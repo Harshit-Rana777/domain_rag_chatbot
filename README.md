@@ -1,3 +1,6 @@
+https://domainragchatbot-knewdbtt7mjwphmhpfgaza.streamlit.app/
+<img width="1470" height="956" alt="Screenshot 2026-12-03 at 6 27 01 PM" src="https://github.com/user-attachments/assets/c41657c9-fff2-4f71-acc5-e59dec54f675" />
+
 # Domain-Specific RAG Chatbot for PDF Question Answering
 
 A Streamlit chatbot that answers questions **only from PDFs you upload** (course notes, policies,
