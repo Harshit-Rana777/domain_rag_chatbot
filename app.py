@@ -110,5 +110,6 @@ if question:
                 {"role": "assistant", "content": answer.text, "sources": answer.sources})
         except LLMError as exc:
             st.error(str(exc))
+            st.session_state.messages.append({"role": "assistant", "content": f"⚠️ {exc}"})  # keep it visible
 
 st.caption("⚠️ AI answers can be wrong. Please verify important or high-stakes information in the source document.")
