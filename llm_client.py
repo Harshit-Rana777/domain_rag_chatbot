@@ -9,8 +9,8 @@ class LLMError(RuntimeError):
 class GeminiLLM:
     def __init__(self, api_key: str = None, model: str = None):
         self.api_key = api_key or os.getenv("GEMINI_API_KEY")
-        # "-latest" aliases follow Google's current Flash model; override with GEMINI_MODEL if needed.
-        self.model = model or os.getenv("GEMINI_MODEL", "gemini-flash-latest")
+        # Override the default with GEMINI_MODEL when deploying a different supported model.
+        self.model = model or os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     def generate(self, prompt: str, system: str) -> str:
         if not self.api_key:
